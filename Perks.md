@@ -11,7 +11,7 @@
 | Hunter                |7
 | Intensive Training    |8
 | Rapid Reload          |9
-| REtention             |0
+| REtention             |10
 | Swift Learner         |11
 | Gun Nut               |12
 | Cannibal              |13
