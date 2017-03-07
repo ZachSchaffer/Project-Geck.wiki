@@ -9,7 +9,7 @@
 | Friend of the Night   |5
 | Theif                 |6
 | Hunter                |7
-| Intensive Training    |8
+| Intense Training      |8
 | Rapid Reload          |9
 | REtention             |10
 | Swift Learner         |11
