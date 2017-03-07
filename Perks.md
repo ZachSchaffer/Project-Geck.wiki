@@ -82,13 +82,3 @@
 | Party Boy             |78
 | Party Girl            |79
 | Balance               |80
-| Ghoulified            |81
-| One of Us             |82
-| Zombie!               |83
-| Freak of Nature       |84
-| Vault Educated        |85
-| Stigmatized           |86
-| Brawler               |87
-| Brutish               |88
-| Schizophrenia         |89
-| Super Soldier         |90
